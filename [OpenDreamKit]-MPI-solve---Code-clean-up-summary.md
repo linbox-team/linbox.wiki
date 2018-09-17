@@ -15,7 +15,7 @@ Vector& solve(Vector& x,
 
 ## Bugs
 
-- Determine what this is (61f986733ef5f66d02a81c449892b1daf91bca24):
+- Determine what this is (by bboyer in 61f986733ef5f66d02a81c449892b1daf91bca24):
 ```c++
 //x @todo temporary - fix this
 //#define inBlasRange(p) true
