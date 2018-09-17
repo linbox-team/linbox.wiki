@@ -32,6 +32,7 @@ Vector& solve(Vector& x,
 
 - [ ] Dimension checking could be done once? Should not be done in both algorithms and solutions at least.
 - [ ] `rational-solver.h` and `rational-solver2.h` (-_-')
+- [ ] `rational-reconstruction.h` and `rational-reconstruction2.h`
 
 ## Test-coverage lack
 
