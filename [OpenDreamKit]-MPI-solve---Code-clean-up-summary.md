@@ -38,3 +38,6 @@ Vector& solve(Vector& x,
 - [ ] Should write a test that try all combinaisons of SolveMethod/Matrix.
 
 ## Benchmark coverage lack
+
+## Gold nuggets
+
