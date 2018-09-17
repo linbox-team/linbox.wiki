@@ -30,7 +30,8 @@ Vector& solve(Vector& x,
 
 ## Code duplication
 
-- [ ] Dimension checking could be done once? Should not be done in both algorithms and solutions at least. 
+- [ ] Dimension checking could be done once? Should not be done in both algorithms and solutions at least.
+- [ ] `rational-solver.h` and `rational-solver2.h` (-_-')
 
 ## Test-coverage lack
 
