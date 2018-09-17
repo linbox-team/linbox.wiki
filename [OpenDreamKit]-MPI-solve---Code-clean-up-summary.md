@@ -15,6 +15,12 @@ Vector& solve(Vector& x,
 
 ## Bugs
 
+- Determine what this is (61f986733ef5f66d02a81c449892b1daf91bca24):
+```c++
+//x @todo temporary - fix this
+//#define inBlasRange(p) true
+```
+
 ## Design issues
 
 - [ ] `solve.h` There are *some* definitions of `solvein`, but they still take `(Vector& x, const Matrix& A, const Vector& b)`? That does not seem in-place and should be removed.
