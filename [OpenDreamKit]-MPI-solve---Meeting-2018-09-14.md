@@ -1,61 +1,64 @@
 ## Cleanup Rational Solver call chain for dense matrices (Ax = b)
-`linbox/solutions/solve.h`
-`linbox/algorithms/rational_solver.h`
-`linbox/algorithms/rational_solver.inl`
-Deadline: August 31st, 2019.
 
+[**⇨ Main board project**](https://github.com/linbox-team/linbox/projects/1)
 
-1. Identify (and fix if needed)
+- `linbox/solutions/solve.h`
+- `linbox/algorithms/rational_solver.h`
+- `linbox/algorithms/rational_solver.inl`
 
-..+ Design issues
-..+ Code duplication
-..+ Bugs
-..+ Test coverage lack
-..+ Benchmark coverage lack
-..+ Gold nuggets (aka great code)
+**Deadline**: August 31st, 2019.
 
-2. (Re)write
+### 1. Identify (and fix if needed)
 
-..+ test suite
-..+ benchmark suite
+- Design issues
+- Code duplication
+- Bugs
+- Test coverage lack
+- Benchmark coverage lack
+- Gold nuggets (aka great code)
 
-3. Parallel algorithms aspects
+### 2. (Re)write
 
-..1. First approach: CRT
-...Zhu's work: MPI, OpenMP, Thread. Solve for different moduli step is parallelized.
-What to do with matrix `A`? Each worker copies it, or distribute it ?
-..2. Second approach: p-adic lifting
-..3. Third approach: hybrid approach CRT/lifting (Chen-Storjohann ISSAC'05)
+- Test suite
+- Benchmark suite
 
-4. Missing pieces
+### 3. Parallel algorithms aspects
 
-**_Ultra high priority_**
-**High priority** 
-_Somewhat high priority_
+- First approach: CRT
+  - Zhu's work: MPI, OpenMP, Thread. Solve for different moduli step is parallelized.
+  - What to do with matrix `A`? Each worker copies it, or distribute it ?
+- Second approach: p-adic lifting
+- Third approach: hybrid approach CRT/lifting (Chen-Storjohann ISSAC'05)
 
-..1 For CRT
+### 4. Missing pieces
 
-...| Sequential    | Parallel      |
-   | ------------- | ------------- |
-   | Multipoint evaluation | Multipoint evaluation |
-   |               | **_CRT_**           |
-   | **Rational reconstruction** (random projection + cleanup) |  |
-   | _Hadamard bound solution_ | |
+- **_Ultra high priority_**
+- **High priority** 
+- _Somewhat high priority_
 
-..2 For p-adic lifting
+#### For CRT
+
+| Sequential    | Parallel      |
+| ------------- | ------------- |
+| Multipoint evaluation | Multipoint evaluation |
+|               | **_CRT_**           |
+| **Rational reconstruction** (random projection + cleanup) |  |
+| _Hadamard bound solution_ | |
+
+#### For p-adic lifting
  
-...Parallelize this using MatVecProd and MatInv mod p (parallel in FFLAS)
+- Parallelize this using MatVecProd and MatInv mod p (parallel in FFLAS)
 
-5. Misc.
+### 5. Misc.
 
-..+ Rework Rational reconstruction (for now it looks like spaghetti code)
-..+ Maybe implement Olesh & Storjohann '07 for rational reconstruction.
-..+ Make some parallel algorithms in SageMath (RatSolve, Rk, Det...)
+- Rework Rational reconstruction (for now it looks like spaghetti code)
+- Maybe implement Olesh & Storjohann '07 for rational reconstruction.
+- Make some parallel algorithms in SageMath (RatSolve, Rk, Det...)
 
-6. First things to do
+### 6. First things to do
 
-..+ Create issues (and meta-issues) tracking the aformentioned tasks. 
-..+ Design work for parallel CRT
-..+ Alexis -> Cleanup
-..+ Zhu -> Clean parallel tests and finish WIP on CRT
-..+ David -> Wildcard
+- Create issues (and meta-issues) tracking the aformentioned tasks. 
+- Design work for parallel CRT
+- Alexis -> Cleanup
+- Zhu -> Clean parallel tests and finish WIP on CRT
+- David -> Wildcard
