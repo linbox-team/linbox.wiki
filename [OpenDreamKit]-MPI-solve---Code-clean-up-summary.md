@@ -23,10 +23,14 @@ Vector& solve(Vector& x,
 
 ## Design issues
 
-- [ ] `solve.h` There are *some* definitions of `solvein`, but they still take `(Vector& x, const Matrix& A, const Vector& b)`? That does not seem in-place and should be removed.
-- [ ] Choosing between `Method::Elimination` and `Method::CRA` feels strange. In `CRA`, what method does it uses underlying?
+- [ ] `solve.h` There are *some* definitions of `solvein`, but they still take `(Vector& x, Matrix& A, const Vector& b)`. They modify the Matrix in place, but they are not defined from everything. We should discuss about making the in-place method by default? Whatever, I would expect the `solvein` to be in-place for the vector, not the matrix.
+- [ ] Choosing between `Method::Elimination` and `Method::CRA` feels strange. In `CRA`, what method does it uses underlying? Fact is, it is done via `Method::CRA` which is a `CRATraits` which holds an `iterationMethod`. This does not seem to work however. I think we should seperate these two concepts.
+- [ ] Why is there a specific `solveCRA`?
+- [ ] We currently have no way to say go through MPI, it just uses it if `__LINBOX_HAVE_MPI` is defined. We should think about how to keep this behavior by default, but allow user switch.
 
 ## Code duplication
+
+- [ ] Dimension checking could be done once? Should not be done in both algorithms and solutions at least. 
 
 ## Test-coverage lack
 
