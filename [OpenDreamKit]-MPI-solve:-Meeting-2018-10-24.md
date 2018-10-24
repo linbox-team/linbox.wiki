@@ -21,7 +21,7 @@ Matrices picked have run times roughly equivalent and are fairly challenging
 to process.
 
 | Matrix order | Bitsize | Nb Nodes | Done? |
-| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- |
 | 1000 | 1000 | 1 | N |
 | 1000 | 1000 | 32 | N |
 | 1000 | 1000 | 64 | N |
@@ -38,7 +38,6 @@ to process.
 | 500 | 10000 | 32 | N |
 | 500 | 10000 | 64 | N |
 | 500 | 10000 | 128 | N |
-
 
 ### 3. tl;dr
 
