@@ -20,7 +20,7 @@ All runs will use `solve in` on `Modular Balanced`.
 Matrices picked have run times roughly equivalent and are fairly challenging
 to process.
 
-| Matrix order | Bitsize | Nb Nodes | Done? |
+| Matrix order | Bitsize | Nb Nodes | Done yet? |
 | --- | --- | --- | --- |
 | 1000 | 1000 | 1 | N |
 | 1000 | 1000 | 32 | Y |
