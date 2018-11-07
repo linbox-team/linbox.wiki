@@ -2,6 +2,7 @@ __NOTE:__ This wiki is currently used by developers. If you are looking for docu
 
 ## OpenDreamKit (2017-2019)
  
+- [Planning](https://github.com/linbox-team/linbox/wiki/%5BODK%5D-Planning)
 - [Code clean-up summary](https://github.com/linbox-team/linbox/wiki/%5BODK%5D-Code-clean-up-summary)
 - [Exposing to Sage](https://github.com/linbox-team/linbox/wiki/%5BODK%5D-Exposing-to-SageMath)
 - [Meeting 2018/09/14](https://github.com/linbox-team/linbox/wiki/%5BODK%5D-Meeting-2018-09-14)
