@@ -11,3 +11,4 @@ __NOTE:__ This wiki is currently used by developers. If you are looking for docu
 - [Meeting 2018/10/10](https://github.com/linbox-team/linbox/wiki/%5BODK%5D-Meeting-2018-10-10)
 - [Meeting 2018/10/17](https://github.com/linbox-team/linbox/wiki/%5BODK%5D-Meeting-2018-10-17)
 - [Meeting 2018/10/24](https://github.com/linbox-team/linbox/wiki/%5BODK%5D-Meeting-2018-10-24)
+- [Meeting 2018/11/14](https://github.com/linbox-team/linbox/wiki/%5BODK%5D-Meeting-2018-11-14)
