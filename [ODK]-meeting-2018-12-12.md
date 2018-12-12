@@ -1,6 +1,6 @@
-*** ODK LinBox meeting 2018-12-12
+# ODK LinBox meeting 2018-12-12
 
-** Winter days debrief
+## Winter days debrief
 Zhu:
  - bug mpi plante au bout 3000 iter -> stop d'initialisé den à 1 -> probablement
  un side effect
@@ -19,7 +19,7 @@ Alexis:
    - doit gérer sparse et blackbox
    - plusieurs petites PR
 
-** Releases à venir
+## Releases à venir
 
  - Givaro semble pret à etre releasé. Reste
    * enlever rmint (pas d'arg contre): pas nécéssairement dans cette release.
@@ -27,7 +27,7 @@ Alexis:
  - fflas-ffpack: encore du debug sur i386 et openblas sur skx
  - linbox: pas nécessaire tout de suite?
 
-** Avancement
+## Avancement
 
 [SV1] Cleanup Solve (Alexis). En cours. Re-écriture from scratch en prenant des
 bouts. Prochain objectif après Hadamard.
