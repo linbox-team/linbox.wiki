@@ -13,14 +13,14 @@
   - ne devrait pas avoir besoin de cette section critique car les nombres sont coprimes par construction des maskedPrimeGenerator
   - bug à corriger: remplacer maxthreads par numthreads dans une section parallele (sinon, pb quand numthreads>nb cores)
   - restructuration:
-          * ne pas utiliser une granularité 8 arbitraire
-          * à la place, remplacer while par for
-          * demande d'avoir une classe cra-omp specialisee pour un builder full
-          * ecrire ce code dans une specialisation du cra-domain-omp pour un full builder.
-          * ajouter une feature dans le constructeur cra-domain full qui retourne un nb d'iteration à faire 
-                   -> besoin d'un getBit dans prime-iter
-                   -> faire un parallel for ou un for avec tasks sur le nb d'iterations
-        -> prépare M4
+    * ne pas utiliser une granularité 8 arbitraire
+    * à la place, remplacer while par for
+    * demande d'avoir une classe cra-omp specialisee pour un builder full
+    * ecrire ce code dans une specialisation du cra-domain-omp pour un full builder.
+    * ajouter une feature dans le constructeur cra-domain full qui retourne un nb d'iteration à faire 
+      -> besoin d'un getBit dans prime-iter
+      -> faire un parallel for ou un for avec tasks sur le nb d'iterations
+      -> prépare M4
 
 ## Upcoming releases
 
