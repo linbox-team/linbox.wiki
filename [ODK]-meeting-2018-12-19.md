@@ -18,9 +18,9 @@
     * demande d'avoir une classe cra-omp specialisee pour un builder full
     * ecrire ce code dans une specialisation du cra-domain-omp pour un full builder.
     * ajouter une feature dans le constructeur cra-domain full qui retourne un nb d'iteration à faire 
-      -> besoin d'un getBit dans prime-iter
-      -> faire un parallel for ou un for avec tasks sur le nb d'iterations
-      -> prépare M4
+      + =>besoin d'un getBit dans prime-iter
+      + => faire un parallel for ou un for avec tasks sur le nb d'iterations
+      + => prépare M4
 
 ## Upcoming releases
 
