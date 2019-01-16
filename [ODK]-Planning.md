@@ -39,14 +39,14 @@ __NOTE:__ Planning edited last on 2018/11/07
 
 # Upcoming tasks
 
-- Alexis: [M1] [M2] [M3] [H1] [SV2] [SV1] [SV3] [R1]
-- Zhu: [M3] [M4] [M5] [D2]
+- Alexis: [M1] [M2] [M3] [H1] [SV2] [SV1] [R1]
+- Zhu: [M3] [M4] [M5] [D2] [B1] [SV3]
 - Group (CP, JGD, AB, HZ): [L1] [D1]
 
 Milestones: 
 - T1: 05/12/2018 [M1,M2] 
 - T2: 16/01/2019 [H1]
-- T3: 13/02/2019 [SV1,SV2,SV3] [M3, M4]  [M5] 
-- T4: 06/03/2019 [L1] [R1]  [SG1]
-- T5: 03/04/2019 [D1,D2] [SG2]  ([MP1,MP2])
+- T3: 13/02/2019 [SV1,SV2,SV3] [M3, M4]  [M5] [B1] 
+- T4: 06/03/2019 [L1]  [SG1]  
+- T5: 03/04/2019 [D1,D2] [SG2]  ([MP1,MP2]) ([R1])
 - T6: 02/05/2019 [C1,C2]  [B1] [B2]
