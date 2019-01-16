@@ -32,7 +32,7 @@ __NOTE:__ Planning edited last on 2018/11/07
 
 ## Priorité moindre: 
   - reduction simultanée de A mod p1,p2, .. pk + parallelization [MP1]
-
+  - reconstruction CRT parallélisée [MP2]
 ## Benchmarks
   - Reflechir à des use-case pour des dimensions types. [B1]
   - benchs et expe [B2]
@@ -44,9 +44,9 @@ __NOTE:__ Planning edited last on 2018/11/07
 - Group (CP, JGD, AB, HZ): [L1] [D1]
 
 Milestones: 
-- T1: 05/12/2018 [M1,M2,M3] 
-- T2: 09/01/2019 [SV1,SV2] [M4] [L1] [H1]
-- T3: 06/02/2019 [R1] [SV3] [D1] [M5] 
-- T4: 06/03/2019 [D2] [MP1]  [C1] [SG1]
-- T5: 03/04/2019 [C2] [SG2] 
-- T6: 02/05/2019 [B1] [B2]
+- T1: 05/12/2018 [M1,M2] 
+- T2: 16/01/2019 [H1]
+- T3: 13/02/2019 [SV1,SV2,SV3] [M3, M4]  [M5] 
+- T4: 06/03/2019 [L1] [R1]  [SG1]
+- T5: 03/04/2019 [D1,D2] [SG2]  ([MP1,MP2])
+- T6: 02/05/2019 [C1,C2]  [B1] [B2]
