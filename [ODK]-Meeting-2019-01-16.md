@@ -4,15 +4,16 @@ ODK Linbox meeting 2019-01-16 CR
 - [H1] terminé + mergé (Hadamard)
 - [M3] solveMPI merge des branches et cleanup still WIP. En attente de merger la boucle for plutot que while du CRT MPI
 - [SV1] (solve refacto)
-    - review du solve WIP: Method::Auto plutot que Method::Hybrid
-        - TODO: solvein -> solveInPlace -> donc aussi detin -> detInPlace rankin -> rankInPLace etc verifier toutes les solutions
-        - verif des dimensions en assert ou if debug (cf contract.h, linbox_check)
-        - nettoyage des method::elimination: plus de NonBLasELimination,
+    - review du solve WIP:
+        - [ ] Method::Auto plutot que Method::Hybrid
+        - [ ] solvein -> solveInPlace -> donc aussi detin -> detInPlace rankin -> rankInPLace etc verifier toutes les solutions
+        - [ ] verif des dimensions en assert ou if debug (cf contract.h, linbox_check)
+        - [ ] nettoyage des method::elimination: plus de NonBLasELimination,
   uniquement DenseElimination et SparseElimination
-        - Dispatch::Sequential plutot que None
-        - Threaded -> SMP ou Paladin
-        - TODO: unifier l'ordre des args du rebind de vecteur (unifier avec  matrix: rebind(mat, field))
-        - remplacer le bits= 26- ... par bestBitsize
+        - [ ] Dispatch::Sequential plutot que None
+        - [ ] Threaded -> SMP ou Paladin
+        - [ ] unifier l'ordre des args du rebind de vecteur (unifier avec  matrix: rebind(mat, field))
+        - [ ] remplacer le bits= 26- ... par bestBitsize
 - reste à finir de passer le reste de la sol.
 - design approuvé
 
