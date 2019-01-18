@@ -8,7 +8,7 @@ ODK Linbox meeting 2019-01-16 CR
         - [x] Method::Auto plutot que Method::Hybrid
         - [ ] solvein -> solveInPlace -> donc aussi detin -> detInPlace rankin -> rankInPLace etc verifier toutes les solutions
         - [ ] verif des dimensions en assert ou if debug (cf contract.h, linbox_check)
-        - [ ] nettoyage des method::elimination: plus de NonBLasELimination,
+        - [x] nettoyage des method::elimination: plus de NonBLasELimination,
   uniquement DenseElimination et SparseElimination
         - [x] Dispatch::Sequential plutot que None
         - [x] Threaded -> SMP ou Paladin
