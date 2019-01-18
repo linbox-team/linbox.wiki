@@ -5,8 +5,7 @@ ODK Linbox meeting 2019-01-16 CR
 - [M3] solveMPI merge des branches et cleanup still WIP. En attente de merger la boucle for plutot que while du CRT MPI
 - [SV1] (solve refacto)
     - review du solve WIP: Method::Auto plutot que Method::Hybrid
-        - TODO: solvein -> solveInPlace -> donc aussi detin -> detInPlace rankin
-    - rankInPLace etc verifier toutes les solutions
+        - TODO: solvein -> solveInPlace -> donc aussi detin -> detInPlace rankin -> rankInPLace etc verifier toutes les solutions
         - verif des dimensions en assert ou if debug (cf contract.h, linbox_check)
         - nettoyage des method::elimination: plus de NonBLasELimination,
   uniquement DenseElimination et SparseElimination
