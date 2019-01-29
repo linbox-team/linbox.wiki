@@ -30,7 +30,7 @@ Expressed in seconds:
 
 ## 2019-01-28
 
-MPI (before suspecting the bugs):
+MPI (before suspecting the bugs - Heuristic prime generation):
 
 | # CORES | N    | B    | ITER  | MODULO  | SOLVE   | CRT    | RR    | TOTAL   |
 |---------|------|------|-------|---------|---------|--------|-------|---------|
