@@ -37,6 +37,14 @@ faire une macro boucle i=0...NT puis pour chaque tache: j=0..localHadamard
 - Regénération des timings depuis données de Zhu (cf Timings)
 
 
+## TODOS de la semaine derniere:
+  * TODO: solvein -> solveInPlace -> donc aussi detin -> detInPlace rankin
+  -> rankInPLace etc verifier toutes les solutions
+  * verif des dimensions en assert ou if debug (cf contract.h, linbox_check)
+  * TODO: unifier l'ordre des args du rebind de vecteur (unifier avec  matrix: rebind(mat, field))
+  * Field->Ring quand on est sur des integer
+
+
 # Zhu
 
  - bug primegen heuristic/det
@@ -60,10 +68,3 @@ faire marche l'hybride plus rapidement que pur MPI:
  * changeant le code OMP+sect critique par du paladin FOR1D avec splitter
  * essayer les numactl & affinity
  * mesure du hybrid
-
-TODOS de la semaine derniere:
-  * TODO: solvein -> solveInPlace -> donc aussi detin -> detInPlace rankin
-  -> rankInPLace etc verifier toutes les solutions
-  * verif des dimensions en assert ou if debug (cf contract.h, linbox_check)
-  * TODO: unifier l'ordre des args du rebind de vecteur (unifier avec  matrix: rebind(mat, field))
-  * Field->Ring quand on est sur des integer
