@@ -18,6 +18,7 @@ Start downloading the last version of OpenMPI from it's official page: http://ww
 
 Decompress the downloaded file (should be called something like openmpi-x.x.x.tar.xxx,
 changing x.x.x for the version downloaded):
+
 tar -xvf openmpi-*
 
 Configure the installation file (making use of the superuser privileges of your system) and this task usually takes between 5 and 10 minutes.
@@ -40,9 +41,15 @@ All that is left to do is to include the path to our path environment the path â
 
 ## Lauch program compiled with MPI  (mpirun(1) man page: https://www.open-mpi.org/doc/v2.0/man1/mpirun.1.php)
 The compiled program could be launched as follows without any user provided parameters:
+
     mpirun -np 2 name_of_compiled_program
+
 Here -np or -n followed with 2 means to launch 2 processes to run the program, a biger integer could be provided by user if more processes are desired to run with.
+
 If user wish to use the runtime affinity of MPI the an option could be put just before the parameter for number of processes, for example the following will launch the program with 2 processes each of which will be mapped to one core:
+
     mpirun --map-by core -np 2 name_of_compiled_program
+
 It is also possible to map one process to one node in the case of launching the program over several nodes of computing centre.
-More detail could be found at the following link:https://www.open-mpi.org/doc/v2.0/man1/mpirun.1.php
+
+More detail could be found at the following link: https://www.open-mpi.org/doc/v2.0/man1/mpirun.1.php
