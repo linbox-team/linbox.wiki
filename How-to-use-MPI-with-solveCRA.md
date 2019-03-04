@@ -12,7 +12,7 @@ For mpich do:
 
 Please make sure not to install mpich and openmpi together. When both openmpi and mpich are installed strange errors will occur and selalib will not work. If you see both installed please remove both and install one.
 
-Manual install for any linux distribution
+### Manual install for any linux distribution
 
 Start downloading the last version of OpenMPI from it's official page: http://www.open-mpi.org/software/ompi
 
