@@ -1,4 +1,4 @@
-##Installation of MPI
+## Installation of MPI
 
 The MPI prerequisite can be installed with a couple of commands on Ubuntu. The only choice to make is between openmpi and mpich2. Most of our testing is done with openmpi but mpich should also work.
 
@@ -32,7 +32,7 @@ export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/home/$USER/.openmpi/lib/"
 
 
 
-##Lauch program compiled with MPI  (mpirun(1) man page: https://www.open-mpi.org/doc/v2.0/man1/mpirun.1.php)
+## Lauch program compiled with MPI  (mpirun(1) man page: https://www.open-mpi.org/doc/v2.0/man1/mpirun.1.php)
 The compiled program could be launched as follows without any user provided parameters:
 mpirun -np 2 name_of_compiled_program
 Here -np or -n followed with 2 means to launch 2 processes to run the program, a biger integer could be provided by user if more processes are desired to run with.
