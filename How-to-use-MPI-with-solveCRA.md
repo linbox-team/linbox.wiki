@@ -39,7 +39,8 @@ All that is left to do is to include the path to our path environment the path â
     export PATH="$PATH:/home/$USER/.openmpi/bin"
     export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/home/$USER/.openmpi/lib/"
 
-## Lauch program compiled with MPI  (mpirun(1) man page: https://www.open-mpi.org/doc/v2.0/man1/mpirun.1.php)
+## Lauch program compiled with MPI
+
 The compiled program could be launched as follows without any user provided parameters:
 
     $ mpirun -np 2 name_of_compiled_program
