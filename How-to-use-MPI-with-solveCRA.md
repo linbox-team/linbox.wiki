@@ -1,5 +1,7 @@
 ## Installation of MPI
 
+### Debian based linux distribution installation using command-line
+
 The MPI prerequisite can be installed with a couple of commands on Ubuntu. The only choice to make is between openmpi and mpich2. Most of our testing is done with openmpi but mpich should also work.
 
 For openmpi do:
@@ -41,11 +43,13 @@ All that is left to do is to include the path to our path environment the path â
 
 ## Lauch program compiled with MPI
 
+### Common instructions for launching a MPI enabled program
+
 The compiled program could be launched as follows without any user provided parameters:
 
     $ mpirun -np 2 name_of_compiled_program
 
-Here -np or -n followed with 2 means to launch 2 processes to run the program, a biger integer could be provided by user if more processes are desired to run with.
+Here -np or -n followed with 2 means to launch 2 processes to run the program, a bigger integer could be provided by user if more processes are desired to run with.
 
 If user wish to use the runtime affinity of MPI the an option could be put just before the parameter for number of processes, for example the following will launch the program with 2 processes each of which will be mapped to one core:
 
@@ -54,3 +58,5 @@ If user wish to use the runtime affinity of MPI the an option could be put just 
 It is also possible to map one process to one node in the case of launching the program over several nodes of computing centre.
 
 More detail could be found at the following link: https://www.open-mpi.org/doc/v2.0/man1/mpirun.1.php
+
+### Detailed case for launching a MPI enabled program with different parameters and user defined arguments
