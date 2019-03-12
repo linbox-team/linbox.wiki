@@ -76,5 +76,10 @@ And to launch the program with personalized parameter values, for example, to be
 
 Suppose you wish to launch the program with more processes on a cluster and map each process to one core, for example, to benchmark solving a system with size 400 x 400 filled with value of bitsize 100 and to map processes to 20 cores, it will be necessary to launch the program as following:
 
-    $ mpirun -np 20 benchmark-solve-cra -n 400 -b 100
+    $ mpirun --map-by core -np 20 benchmark-solve-cra -n 400 -b 100
 
+More sophisticatesly if you wish to launch the program with 20 processes and map each process to one node, for example, to benchmark solving a system with size 400 x 400 filled with value of bitsize 100 and to map processes to 20 nodes, it will be necessary to adapt the program launching as follows:
+
+    $ mpirun --map-by node -np 20 benchmark-solve-cra -n 400 -b 100
+
+And more advanced examples could be found at the following link: https://www.open-mpi.org/doc/v2.0/man1/mpirun.1.php
