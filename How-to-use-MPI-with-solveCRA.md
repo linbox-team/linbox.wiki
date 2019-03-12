@@ -33,7 +33,7 @@ For openmpi do:
 
     $ sudo zypper install openmpi openmpi-devel
 
-For any linux distribution, please make sure not to install mpich and openmpi together. When both openmpi and mpich are installed strange errors will occur and selalib will not work. If you see both installed please remove both and install one.
+**For any linux distribution, please make sure not to install mpich and openmpi together. When both openmpi and mpich are installed strange errors will occur and selalib will not work. If you see both installed please remove both and install one.**
 
 ### Manual install for any linux distribution
 
@@ -62,7 +62,7 @@ All that is left to do is to include the path to our path environment the path â
     export PATH="$PATH:/home/$USER/.openmpi/bin"
     export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/home/$USER/.openmpi/lib/"
 
-## Lauch program compiled with MPI
+## Launch program compiled with MPI
 
 ### Common instructions for launching a MPI enabled program
 
