@@ -12,7 +12,28 @@ For mpich do:
 
     $ sudo apt-get install mpich libmpich-dev libhdf5-mpich-dev
 
-Please make sure not to install mpich and openmpi together. When both openmpi and mpich are installed strange errors will occur and selalib will not work. If you see both installed please remove both and install one.
+
+### Redhat based linux distribution installation using command-line
+
+The MPI prerequisite can be installed with a couple of commands on Ubuntu. The only choice to make is between openmpi and mpich2. Most of our testing is done with openmpi but mpich should also work.
+
+For openmpi do:
+
+    $ sudo yum install openmpi openmpi-devel
+
+For mpich do:
+
+    $ sudo yum install mpich mpich-devel
+
+### Suse linux distribution OpenMPI installation using command-line
+
+The MPI prerequisite can be installed with a couple of commands on Ubuntu. The only choice to make is between openmpi and mpich2. Most of our testing is done with openmpi but mpich should also work.
+
+For openmpi do:
+
+    $ sudo zypper install openmpi openmpi-devel
+
+For any linux distribution, please make sure not to install mpich and openmpi together. When both openmpi and mpich are installed strange errors will occur and selalib will not work. If you see both installed please remove both and install one.
 
 ### Manual install for any linux distribution
 
