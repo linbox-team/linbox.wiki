@@ -60,3 +60,21 @@ It is also possible to map one process to one node in the case of launching the 
 More detail could be found at the following link: https://www.open-mpi.org/doc/v2.0/man1/mpirun.1.php
 
 ### Detailed case for launching a MPI enabled program with different parameters and user defined arguments
+
+Let's consider of launching the benchmark-solve-cra inside the benchmarks directory, a user first needs to move into the concerning directory with the program named benchmark-solve-cra.C then type the following command that will compile the desired program with the provided Makefile:
+
+    $ make benchmark-solve-cra
+
+Once the comilation finishes without error, we can launch the executable with defaut parameter values and with for example 2 processes as follows:
+
+    $ mpirun -np 2 benchmark-solve-cra
+
+
+And to launch the program with personalized parameter values, for example, to benchmark solving a system with size 400 x 400 filled with value of bitsize 100, it will be required to launch the program as following:
+
+    $ mpirun -np 2 benchmark-solve-cra -n 400 -b 100
+
+Suppose you wish to launch the program with more processes on a cluster and map each process to one core, for example, to benchmark solving a system with size 400 x 400 filled with value of bitsize 100 and to map processes to 20 cores, it will be necessary to launch the program as following:
+
+    $ mpirun -np 20 benchmark-solve-cra -n 400 -b 100
+
