@@ -103,7 +103,7 @@ Suppose you wish to launch the program with more processes on a cluster and map 
 
     $ mpirun --map-by core -np 20 benchmark-solve-cra -n 400 -b 100
 
-More sophisticatesly if you wish to launch the program with 20 processes and map each process to one node, for example, to benchmark solving a system with size 400 x 400 filled with value of bitsize 100 and to map processes to 20 nodes, it will be necessary to adapt the program launching as follows:
+More sophisticatedly if you wish to launch the program with 20 processes and map each process to one node, for example, to benchmark solving a system with size 400 x 400 filled with value of bitsize 100 and to map processes to 20 nodes, it will be necessary to adapt the program launching as follows:
 
     $ mpirun --map-by node -np 20 benchmark-solve-cra -n 400 -b 100
 
