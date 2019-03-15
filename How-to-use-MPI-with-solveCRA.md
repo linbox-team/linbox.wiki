@@ -84,7 +84,7 @@ More detail could be found at the following link: https://www.open-mpi.org/doc/v
 
 First configure linbox to enable mpi (because it is off by default):
 
-    $ ./configure.sh --with-mpi=yes
+    $ ./configure --with-mpi=yes
 
 Let's consider of launching the benchmark-solve-cra inside the benchmarks directory, a user first needs to move into the concerning directory with the program named benchmark-solve-cra.C then type the following command that will compile the desired program with the provided Makefile:
 
