@@ -30,11 +30,11 @@ Dixon refacto: <same as last week> branch "dixon-refacto"
 ## Zhu:
 - bench fgemv sur un  gros multicoeur (hpac ou luke42)
   - conclusions: 
-    */ row,grain meilleur avec petit grain, kaapi inutile
-    */ grain à 8 encore meilleur (sur 8kx8k --> 1000 tâches !)
-    */ pourquoi row,thread mauvais ? rhs toujours dans le cache en cas
+    * row,grain meilleur avec petit grain, kaapi inutile
+    * grain à 8 encore meilleur (sur 8kx8k --> 1000 tâches !)
+    * pourquoi row,thread mauvais ? rhs toujours dans le cache en cas
 de petit grain, mais pas en gros grain ???
-    */ RNS fait grossir la mémoire: ex: 8Kx8k sur 200 bits (+128 bits
+    * RNS fait grossir la mémoire: ex: 8Kx8k sur 200 bits (+128 bits
 mpz) = 3Go ==> 22Go pendant le calcul
   - TODO: vérifier les fuites mémoires RNS ==> valgrind
   - TODO: faire un PR
