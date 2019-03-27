@@ -50,9 +50,9 @@ Milestones:
 - T6: 02/05/2019 [C1,C2]  [B1] [B2]
 
 Effective:
-27/03/2019: 
-DONE: [H1] [M1,M2,M3]
-CANCEL: [M4,M5]
-REVIEW: [SV1,SV2]
-WIP: [SV3] [SG1]
-TODO: [L1,R1] [D1,D2] [C1,C2] [SG2] [B1,B2] ([MP1,MP2])
+- 27/03/2019: 
+  - DONE: [H1] [M1,M2,M3]
+  - CANCEL: [M4,M5]
+  - REVIEW: [SV1,SV2]
+  - WIP: [SV3] [SG1]
+  - TODO: [L1,R1] [D1,D2] [C1,C2] [SG2] [B1,B2] ([MP1,MP2])
