@@ -11,8 +11,11 @@
   * [cleanup] ratreconstruct [R1]
 
 ### Dense
-  - [new algo] implem Dixon-CRT-BLAS3 à la IML sequential (Chen Storjohann) [D1]
-  - [parallelization] Dixon-CRT-BLAS3 with OMP (paladin within [D1] result) [D2]
+  - [new algo] implem Dixon-CRT-BLAS3 à la IML sequential (Chen Storjohann) : 
+     - [D1a] plusieurs nombres premiers, regrouper les A*b dans Z pour utiliser fgemm
+     - [D1b] LLL (lattice reduction) pour la reconstruction finale
+  - [parallelization] Dixon-CRT-BLAS3 with OMP (paladin within [D1a] result) [D2]
+
 ### Sparse
   - [parallelization] Dixon generic OMP (Wiedemann, sparseGauss) (lesser priority) [C1]
   - [algo] improve sparseGauss seq (move SPASM in LinBox) [C2]
@@ -54,5 +57,13 @@ Effective:
   - DONE: [H1] [M1,M2,M3]
   - CANCEL: [M4,M5]
   - REVIEW: [SV1,SV2]
-  - WIP: [SV3] [SG1]
-  - TODO: [L1,R1] [D1,D2] [C1,C2] [SG2] [B1,B2] ([MP1,MP2])
+  - WIP: [SV3] [SG1] [B2]
+  - TODO: [L1,R1] [D1,D2] [C1,C2] [SG2] [B1] ([MP1,MP2])
+- REORG ?
+  - 03/04/2019 : [SV3] [SG1] 
+  - 02/05/2019 : [L1] [SG2]
+  - 03/06/2019 : [R1] [D1a]
+  - 01/07/2019 : [D2] [D1b]
+  - 01/08/2019 : [B1,B2] 
+  - 31/08/2019 : [C1,C2]
+
