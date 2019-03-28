@@ -9,7 +9,7 @@
   - TODO: segfault sur des solve -> ajouter une issue pour chaque pb
   - état de la PR ready for review
 
-Dixon refacto: <same as last week> branch "dixon-refacto"
+- Dixon refacto: <same as last week> branch "dixon-refacto"
   - commentaires explicatifs du monolithic solve (rational-solver.inl)
 -> nettoyage à faire (découper en morceaux, factoriser le codes, tester 
   - lifting container est bien factorisée
