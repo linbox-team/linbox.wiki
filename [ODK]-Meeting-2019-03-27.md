@@ -10,15 +10,15 @@
   - état de la PR ready for review
 
 Dixon refacto: <same as last week> branch "dixon-refacto"
- - commentaires explicatifs du monolithic solve (rational-solver.inl)
+  - commentaires explicatifs du monolithic solve (rational-solver.inl)
 -> nettoyage à faire (découper en morceaux, factoriser le codes, tester 
- - lifting container est bien factorisée
- - mais le rational solver fait des duplications inutiles pour chaque cas (sparse, BB, dense)
- - sortir le certif d'inconsistance
- - faire une passe de nettoyage/ mise à jour par rapport aux fonctionnalités dans ffpack.
+  - lifting container est bien factorisée
+  - mais le rational solver fait des duplications inutiles pour chaque cas (sparse, BB, dense)
+  - sortir le certif d'inconsistance
+  - faire une passe de nettoyage/ mise à jour par rapport aux fonctionnalités dans ffpack.
   A garder en tete pour le design:
- - possibilité d'avoir une famille de vecteurs inconnus (matrix)
- - hybrid CRT-Dixon -> matrix modulo différents premiers pour chaque colonne.
+  - possibilité d'avoir une famille de vecteurs inconnus (matrix)
+  - hybrid CRT-Dixon -> matrix modulo différents premiers pour chaque colonne.
 
 - SV3 de Zhu à Alexis
   - benchmark solve PR 192
