@@ -10,10 +10,10 @@
 - Dixon refacto: branch "dixon-refacto"
   - factorisation du code des TAS 
   - cas particulier A=0
-  A garder en tete pour le design:<same last week>
-  - possibilité d'avoir une famille de vecteurs inconnus (matrix)
-  - hybrid CRT-Dixon -> matrix modulo différents premiers pour chaque colonne.
-  - bug 2x1 en bitsize > 52 -> fait planter blackbox/apply.h (q-adic matrix) -> cauchemard -> recherche du bug ou contournement à faire
+  - A garder en tete pour le design:<same last week>
+    - possibilité d'avoir une famille de vecteurs inconnus (matrix)
+    - hybrid CRT-Dixon -> matrix modulo différents premiers pour chaque colonne.
+    - bug 2x1 en bitsize > 52 -> fait planter blackbox/apply.h (q-adic matrix) -> cauchemard -> recherche du bug ou contournement à faire
 
 - SV3 benchmark solve PR 192 
   - ready for review
