@@ -11,7 +11,7 @@
   * [cleanup] ratreconstruct [R1]
 
 ### Dense
-  - [new algo] implem Dixon-CRT-BLAS3 à la IML sequential (Chen Storjohann) : 
+  - [new algo] implem Dixon-CRT-BLAS3 à la IML sequential ([Chen-Storjohann](https://cs.uwaterloo.ca/~astorjoh/p92-chen.pdf)) : 
      - [D1a] plusieurs nombres premiers, regrouper les A*b dans Z pour utiliser fgemm
      - [D1b] LLL (lattice reduction) pour la reconstruction finale
   - [parallelization] Dixon-CRT-BLAS3 with OMP (paladin within [D1a] result) [D2]
