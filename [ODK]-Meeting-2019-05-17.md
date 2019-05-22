@@ -24,13 +24,13 @@
 ## Zhu:
 
 API utilisateur: 
-1. Modular<double>
-2. Modular<Integer>
-3. ZRing<Integer>
+1. `Modular<double>`
+2. `Modular<Integer>`
+3. `ZRing<Integer>`
 
 On veut accélerer 2 et 3.
 
-- paralleliser les codes rns au niveau CRT pour fgemv<ZZ>: s'appuyer sur l'existant:
+- paralleliser les codes rns au niveau CRT pour `fgemv<ZZ>`: s'appuyer sur l'existant:
    * compose helpers et RNSModular dans fflas_fgemm/fgemm_classical_mp.inl
  -> à adapter dans fflas_fgemv_mp.inl:
 
