@@ -50,14 +50,14 @@ TODO next:
 
 
 - becnhmarks fgemv
-    -> confirme que les init et convert sont sequentiels
-	-> regarder avec moins de coeurs, 
-	-> essayer de tuner pour avoir un meilleur speed-up (comprendre où est le blocage).
-	-> paralleliser les finit_rns and fconvert_rns (existe dejà , vérifier si il sont bien appelés)
- -> vérifier que ENABLE_CHECKER_fgemm est disabled (sinon, c'est le dgemm séquentiel qui est appelé).
- -> dans field/rns-double.inl remplacer les Recursive, TwoDAdaptive par un Block Threads
- -> vérifier que cette partie est bien parallèle (afficher le numthreads du helper etc). 
- -> Tracer ce qui se passe dans le init pour voir pourquoi c'est long
+    - confirme que les init et convert sont sequentiels
+        - regarder avec moins de coeurs, 
+        - essayer de tuner pour avoir un meilleur speed-up (comprendre où est le blocage).
+        - paralleliser les finit_rns and fconvert_rns (existe dejà , vérifier si il sont bien appelés)
+   - vérifier que ENABLE_CHECKER_fgemm est disabled (sinon, c'est le dgemm séquentiel qui est appelé).
+   - dans field/rns-double.inl remplacer les Recursive, TwoDAdaptive par un Block Threads
+   - vérifier que cette partie est bien parallèle (afficher le numthreads du helper etc). 
+   - Tracer ce qui se passe dans le init pour voir pourquoi c'est long
 
 
 
