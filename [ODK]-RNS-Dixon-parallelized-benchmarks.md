@@ -1,19 +1,24 @@
 # 2019-06-25
 
-These runs have been done with the following improvements:
+These runs have been done with the following setup:
+- Nothing within the Init is done in parallel.
+    - > COULD HAVE PARALLELIZATION ON THE COMPUTATION OF INVERSES
+- Parallel for the euclidian division and apply of inverses.
 - Parallel FGEMM for residues update with `FFLAS::ParSeqHelper::Compose<RNSParallel, FGEMMSequential>(4, 4)`
     - > COULD BE IMPROVED BY NOT HARDCODING ANYTHING
 - `R[j] <= R[j] / pj` is not parallel
-- `fconvert_rns` to get `R` in ZZ is done on matrix. 
+    - > FIND OUT WHY IT IS NOT WORKING SIMPLY
+- `fconvert_rns` to get `R` in ZZ is done on matrix.
 
-- D_LIFT: Classic Dixon lifting + RatRecon
-- D_IT: Classic Dixon number of iterations
-- R_IT: RNS Dixon number of iterations
-- R_INIT: RNS Dixon precomputing inverses mod all pj
-- R_LIFT: RNS Dixon lifting accumulations
-- R_CRTP: RNS Dixon CRT all progress()
-- R_CRT: RNS Dixon CRT result()
-- R_RAT: RNS Dixon rational reconstruction
+Naming conventions:
+- `D_LIFT`: Classic Dixon lifting + RatRecon
+- `D_IT`: Classic Dixon number of iterations
+- `R_IT`: RNS Dixon number of iterations
+- `R_INIT`: RNS Dixon precomputing inverses mod all pj
+- `R_LIFT`: RNS Dixon lifting accumulations
+- `R_CRTP`: RNS Dixon CRT all progress()
+- `R_CRT`: RNS Dixon CRT result()
+- `R_RAT`: RNS Dixon rational reconstruction
 
 ## HPAC (OpenBLAS)
 
