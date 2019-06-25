@@ -11,6 +11,7 @@ These runs have been done with the following setup:
 - `fconvert_rns` to get `R` in ZZ is done on matrix.
 
 Naming conventions:
+- `PRIMES`: The number of primes used for RNS Dixon. Basically how much we can parallelized.
 - `D_LIFT`: Classic Dixon lifting + RatRecon
 - `D_IT`: Classic Dixon number of iterations
 - `R_IT`: RNS Dixon number of iterations
@@ -22,7 +23,7 @@ Naming conventions:
 
 ## HPAC (OpenBLAS)
 
-| DIM | BITSIZE | THREADS | D_IT | D_LIFT  | R_IT | R_INIT | R_LIFT  | R_CRTP | R_CRT | R_RAT |
+| DIM | BITSIZE | PRIMES  | D_IT | D_LIFT  | R_IT | R_INIT | R_LIFT  | R_CRTP | R_CRT | R_RAT |
 |-----|---------|---------|------|---------|------|--------|---------|--------|-------|-------|
 | 100 | 100     | 256     | 800  | .3171   | 4    | .6772  | .2350   | .0379  | .0128 | .0248 |
 | 100 | 100     | 128     | 805  | .3123   | 8    | .3398  | .2805   | .0285  | .0128 | .0250 |
@@ -42,7 +43,7 @@ Naming conventions:
 
 ## Boree (BLIS)
 
-| DIM  | BITSIZE | THREADS | D_IT | D_LIFT  | R_IT | R_INIT | R_LIFT  | R_CRTP | R_CRT  | R_RAT  |
+| DIM  | BITSIZE | PRIMES  | D_IT | D_LIFT  | R_IT | R_INIT | R_LIFT  | R_CRTP | R_CRT  | R_RAT  |
 |------|---------|---------|------|---------|------|--------|---------|--------|--------|--------|
 | 100  | 100     | 32      | 807  | .1426   | 31   | .1494  | .1103   | .0105  | .0066  | .0135  |
 | 100  | 200     | 32      | 1571 | .3465   | 60   | .1532  | .3258   | .0249  | .0182  | .0408  |
@@ -54,6 +55,6 @@ Naming conventions:
 
 One `D_LIFT` details:
 
-| DIM  | BITSIZE | THREADS | DIV and c = A^{-1} r | FGEMM R <= R - Ac | R <= R / p | CONVERT r <= Q + R | 
+| DIM  | BITSIZE | PRIMES  | DIV and c = A^{-1} r | FGEMM R <= R - Ac | R <= R / p | CONVERT r <= Q + R | 
 |------|---------|---------|----------------------|-------------------|------------|--------------------|
 | 1000 | 100     | 32      | 0.0219879            | 0.0230379         | 0.014802   | 0.0106769          |
