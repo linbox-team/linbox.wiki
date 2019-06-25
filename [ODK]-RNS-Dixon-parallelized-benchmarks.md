@@ -1,13 +1,21 @@
-# HPAC
+# 2019-06-25
+
+These runs have been done with the following improvements:
+- Parallel FGEMM for residues update with `FFLAS::ParSeqHelper::Compose<RNSParallel, FGEMMSequential>(4, 4)`
+    - > COULD BE IMPROVED BY NOT HARDCODING ANYTHING
+- `R[j] <= R[j] / pj` is not parallel
+- `fconvert_rns` to get `R` in ZZ is done on matrix. 
 
 - D_LIFT: Classic Dixon lifting + RatRecon
 - D_IT: Classic Dixon number of iterations
 - R_IT: RNS Dixon number of iterations
 - R_INIT: RNS Dixon precomputing inverses mod all pj
-- R_LIFT: RNS Dixon lifting cumulated
+- R_LIFT: RNS Dixon lifting accumulations
 - R_CRTP: RNS Dixon CRT all progress()
 - R_CRT: RNS Dixon CRT result()
 - R_RAT: RNS Dixon rational reconstruction
+
+## HPAC (OpenBLAS)
 
 | DIM | BITSIZE | THREADS | D_IT | D_LIFT  | R_IT | R_INIT | R_LIFT  | R_CRTP | R_CRT | R_RAT |
 |-----|---------|---------|------|---------|------|--------|---------|--------|-------|-------|
@@ -26,3 +34,15 @@
 | 200 | 100     | 32      | 1631 | 1.2162  | 61   | .3204  | 1.3498  | .0915  | .0721 | .1044 |
 | 300 | 100     | 32      | 2421 | 3.0914  | 91   | .7353  | 2.6728  | .2338  | .1972 | .2580 |
 | 400 | 100     | 32      | 3250 | 14.3534 | 122  | 2.0951 | 10.9242 | .6531  | .6323 | .5688 |
+
+## Boree (BLIS)
+
+| DIM  | BITSIZE | THREADS | D_IT | D_LIFT  | R_IT | R_INIT | R_LIFT  | R_CRTP | R_CRT  | R_RAT  |
+|------|---------|---------|------|---------|------|--------|---------|--------|--------|--------|
+| 100  | 100     | 32      | 807  | .1426   | 31   | .1494  | .1103   | .0105  | .0066  | .0135  |
+| 100  | 200     | 32      | 1571 | .3465   | 60   | .1532  | .3258   | .0249  | .0182  | .0408  |
+| 200  | 100     | 32      | 1608 | .6997   | 61   | .4154  | .5350   | .0492  | .0371  | .0557  |
+| 300  | 100     | 32      | 2452 | 1.8967  | 91   | .7970  | 1.2881  | .1215  | .1020  | .1354  |
+| 400  | 100     | 32      | 3227 | 5.2680  | 122  | 1.3045 | 2.5307  | .2442  | .2108  | .2635  |
+|      |         |         |      |         |      |        |         |        |        |        |
+| 1000 | 100     | 32      | 8109 | 90.4061 | 307  | 7.5955 | 25.1093 | 2.1447 | 1.8424 | 2.1459 |
