@@ -75,33 +75,33 @@ Effective:
   - 01/08/2019 : [B1,B2] 
   - 31/08/2019 : [C1,C2]
 
--26/06/2019 Livrables ODK: 
+#26/06/2019 Livrables ODK: 
   - D5.9 LB parallel to Sage (supprimé et mergé dans 5.14)
   - D5.12 Releases
   - D5.14 Exact LinAlg on distrib. and heterogeneous: ex. Rat Solve 
   - D3.11 HPC enabled Sage distrib. 
 
-DONE:
+##DONE:
 [SV1,SV2,SV3] Solve clean/test/bench --> Dense D5.14
 [M1,M2,M3] CRAMPI --> D5.14
 [L1,H1] Dixon/Hadamard --> D5.12
 [SG1] pFFLAS dans Sage --> D3.11 
 
-WIP:
+##WIP:
 [D1a,D2] MultiMod --> D5.14
 [R1] RatRecon --> D5.12
 [B1,B2] use-case / bench/expé --> D5.14
 
-CANCEL:
+##CANCEL:
 [M4,M5] CRAOMP, CRAHybrid
 [C1,C2] SparseGauss
 [SG2] par LB dans Sage
 [MP1,MP2] par simul. reduc / par CRT recon 
 
-Planning été:
-Zhu 👍  
+##Planning été:
+###Zhu 👍  
   - [B1,B2] sur [M1,M2,M3] et [M4,M5] : tout M à exposer/nettoyer/benchmark + courbes
   - courbes sur hpac + luke's : maximum de noeuds et coeurs
   - FFLAS-cuBLAS : revival --> macros m4, benchmark-fgemm avec le dgemm de cuBLAS + README
-Alexis 👍 
+###Alexis 👍 
   - [B1,B2] sur [D1,D2] et [M5] : idem + comparaisons avec CRA sur SMP 
