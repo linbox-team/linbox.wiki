@@ -3,10 +3,10 @@
 ## Alexis:
 
 * RNS pour fgemv basé sur FFLAS::RNSInteger
--> debugger pourquoi certaines cols plantent
-   -> pb d'approx de bornes -> on les calcule en valeur désormais -> fixé
--> faire les convert et le IVD.addin en matriciel
-   -> done
+- debugger pourquoi certaines cols plantent
+   - pb d'approx de bornes -> on les calcule en valeur désormais -> fixé
+- faire les convert et le IVD.addin en matriciel
+   - done
 
  -parallélisation de fgemm pour l'update: 3 options
    * Paralle:rnsmodulus
