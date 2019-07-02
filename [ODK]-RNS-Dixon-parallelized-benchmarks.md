@@ -1,3 +1,29 @@
+# 2019-07-02
+
+These runs have been done with the following setup:
+- Parallel init for the inverses precomputations.
+- Parallel for the euclidian division and apply of inverses.
+- Parallel FGEMM for residues update with runtime configurable ParSeqHelper::Compose
+- Parallel and cache-friendly `R[j] <= R[j] / pj`
+- Matrix-based `fconvert_rns` and `addin(R, Q)`.
+
+__NOTE__: Previous runs (2019-06-25) were done with ./test-solve-full, these are now done with ./benchmark-dense-solve. Each result is the median value over three iterations.
+
+## Boree (BLIS)
+
+| DIM | BSIZE | PRIMES | THRDS | RNSFGEMM        | USER (D/R)      | REAL (D/R)     |
+|-----|-------|--------|-------|-----------------|-----------------|----------------|
+| 100 | 100   | 12     | 4     | ParallelRnsOnly | .1760/.3800     | .1729/.1308    |
+| 100 | 100   | 12     | 2     | ParallelRnsOnly | .1640/.2720     | .1599/.1541    |
+| 100 | 100   | 12     | 1     | ParallelRnsOnly | .1520/.2000     | .1551/.1970    |
+|     |       |        |       |                 |                 |                |
+| 500 | 100   | 12     | 4     | ParallelRnsOnly | 9.8840/17.1360  | 9.9488/5.8152  |
+| 500 | 100   | 12     | 2     | ParallelRnsOnly | 10.8560/10.0880 | 10.8792/6.0366 |
+| 500 | 100   | 12     | 1     | ParallelRnsOnly | 10.2360/7.4880  | 10.2764/7.5018 |
+
+- Faire `omp_set_num_threads()` a un petit impact sur le Dixon séquentiel.
+- Dès n = 500, DixonRNS est plus performant que Dixon séquentiel, même sans threading.
+
 # 2019-06-25
 
 These runs have been done with the following setup:
