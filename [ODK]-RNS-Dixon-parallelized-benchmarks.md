@@ -68,6 +68,15 @@ __NOTE__: Previous runs (2019-06-25) were done with ./test-solve-full, these are
 | 1000 | 100   | 32     | 32    | ParallelRnsOnly | 205.2720/575.9480 | 205.4940/94.2071 |
 | 1000 | 100   | 256    | 32    | ParallelRnsOnly | /365.5400         | /84.3257         |
 
+| DIM  | BSIZE | PRIMES | THRDS | RNSFGEMM        | USER (D/R)          | REAL (D/R)         |
+|------|-------|--------|-------|-----------------|---------------------|--------------------|
+| 100  | 100   | 32     | 32    | ParallelRnsOnly | .3440/29.4120       | .2657/1.6594       |
+| 500  | 100   | 32     | 32    | ParallelRnsOnly | 12.6920/198.9280    | 12.6396/22.8117    |
+| 1000 | 100   | 32     | 32    | ParallelRnsOnly | 205.2720/575.9480   | 205.4940/94.2071   |
+| 1000 | 100   | 256    | 32    | ParallelRnsOnly | /365.5400           | /84.3257           |
+|      |       |        |       |                 |                     |                    |
+| 2000 | 100   | 256    | 32    | ParallelRnsOnly | 1259.9800/1763.0900 | 1262.3600/389.6000 |
+
 # 2019-06-25
 
 These runs have been done with the following setup:
