@@ -24,6 +24,41 @@ __NOTE__: Previous runs (2019-06-25) were done with ./test-solve-full, these are
 - Faire `omp_set_num_threads()` a un petit impact sur le Dixon séquentiel.
 - Dès n = 500, DixonRNS est plus performant que Dixon séquentiel, même sans threading.
 
+| DIM | BSIZE | PRIMES | THRDS | RNSFGEMM        | USER (D/R)       | REAL (D/R)      |
+|-----|-------|--------|-------|-----------------|------------------|-----------------|
+| 500 | 100   | 1      | 4     | ParallelRnsOnly | 12.0240/120.2600 | 12.0441/32.0655 |
+| 500 | 100   | 4      | 4     | ParallelRnsOnly | 10.3920/31.0160  | 10.4289/9.0184  |
+| 500 | 100   | 8      | 4     | ParallelRnsOnly | 11.8560/20.5560  | 11.8805/6.3450  |
+| 500 | 100   | 16     | 4     | ParallelRnsOnly | 11.0520/14.9640  | 11.0828/5.2746  |
+| 500 | 100   | 32     | 4     | ParallelRnsOnly | 9.9400/13.8520   | 9.9576/5.7068   |
+| 500 | 100   | 64     | 4     | ParallelRnsOnly | 10.9080/15.8160  | 10.9519/8.8123  |
+
+- Le nombre de nombres premiers à utiliser dépend du problème. Il n'y a pas de valeur magique.
+
+| DIM | BSIZE | PRIMES | THRDS | RNSFGEMM          | USER (D/R)      | REAL (D/R)     |
+|-----|-------|--------|-------|-------------------|-----------------|----------------|
+| 500 | 100   | 12     | 4     | ParallelRnsOnly   | 11.0280/17.1680 | 11.0519/6.0090 |
+| 500 | 100   | 12     | 4     | ParallelFgemmOnly | 10.8480/18.9560 | 10.8860/6.3640 |
+| 500 | 100   | 12     | 4     | BothSequential    | 10.8560/14.1320 | 10.8713/6.0654 |
+| 500 | 100   | 12     | 4     | BothParallel      | 10.7680/16.5080 | 10.8045/5.8532 |
+|     |       |        |       |                   |                 |                |
+| 500 | 100   | 12     | 8     | ParallelRnsOnly   | 11.1320/13.3560 | 11.2400/6.0732 |
+| 500 | 100   | 12     | 8     | ParallelFgemmOnly | 9.4920/10.2120  | 9.5009/6.3665  |
+| 500 | 100   | 12     | 8     | BothSequential    | 12.1280/10.1600 | 12.1606/6.3014 |
+| 500 | 100   | 12     | 8     | BothParallel      | 10.2440/13.5720 | 10.2528/6.2492 |
+
+- Difficile de dire quoi que ce soit, il y a pas mal de variance en fonction des nombres premiers tirés.
+
+| DIM | BSIZE | PRIMES | THRDS | D_IT | D_LIFT  | D_TOT   | R_TOT  | R_INIT | R_LIFT | R_CRT_RAT |
+|-----|-------|--------|-------|------|---------|---------|--------|--------|--------|-----------|
+| 500 | 100   | 12     | 4     | 4112 | 10.7063 | 10.8053 | 6.1891 | .4569  | 4.4476 | 1.2825    |
+| 500 | 100   | 16     | 4     | 4058 | 11.6784 | 11.8271 | 5.6998 | .4931  | 4.0675 | 1.1370    |
+| 500 | 100   | 32     | 4     | 4029 | 11.2154 | 11.3647 | 5.5958 | .8869  | 3.4842 | 1.2208    |
+| 500 | 100   | 64     | 4     | 4039 | 11.2943 | 11.4433 | 5.7470 | 1.6033 | 2.8665 | 1.2717    |
+| 500 | 100   | 128    | 4     | 4063 | 11.3224 | 11.4718 | 7.0930 | 3.0806 | 2.6821 | 1.3212    |
+
+- Chercher R_INIT = R_LIFT n'est pas le meilleur. Mais sur une machine très parallèle, R_LIFT gagnera beaucoup à avoir beaucoup de nombres premiers.
+
 # 2019-06-25
 
 These runs have been done with the following setup:
