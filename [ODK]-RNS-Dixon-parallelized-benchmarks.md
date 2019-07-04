@@ -64,8 +64,9 @@ __NOTE__: Previous runs (2019-06-25) were done with ./test-solve-full, these are
 | DIM | BSIZE | PRIMES | THRDS | RNSFGEMM        | USER (D/R)      | REAL (D/R)     |
 |-----|-------|--------|-------|-----------------|-----------------|----------------|
 | 500 | 100   | 12     | 4     | ParallelRnsOnly | 10.6400/17.1400 | 10.6651/5.9145 |
+| 500 | 100   | 12     | 8     | ParallelRnsOnly | 10.3560/13.9040 | 10.3891/5.8261 |
 
-- Pas de slowing
+- Pas de slow-down avec PALADIN. Merci Zhu!
 
 ## HPAC (OpenBLAS)
 
