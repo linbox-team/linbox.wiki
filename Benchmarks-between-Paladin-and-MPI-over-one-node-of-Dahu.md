@@ -13,8 +13,6 @@ UserTime: 12.624 RealTime: 13.0545 Bitsize: 51477.8 -i 3 -q -1 -n 500 -b 100 -s 
 
 ### MPI+Paladin
 
-UserTime: 8.688 RealTime: 6.21385 Bitsize: 51479.3 -i 1 -q -1 -n 500 -b 100 -s 1562680654 -d "Combined" <br/>
-UserTime: 7.232 RealTime: 6.29603 Bitsize: 51479.3 -i 1 -q -1 -n 500 -b 100 -s 1562680654 -d "Combined" <br/>
 UserTime: 9.196 RealTime: 6.40234 Bitsize: 51479.3 -i 1 -q -1 -n 500 -b 100 -s 1562680654 -d "Combined" <br/>
 
 
