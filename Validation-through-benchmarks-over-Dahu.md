@@ -27,7 +27,7 @@ UserTime: 6.148 RealTime: 6.16084 Bitsize: 51479 -i 3 -q -1 -n 500 -b 100 -s 156
 UserTime: 13.264 RealTime: 13.5647 Bitsize: 51484.4 -i 1 -q -1 -n 500 -b 100 -s 1562742304 -d "Distributed"
 
 
-## 1000 x 1000 and 100 bits among 4 nodes using MPI
+## 1000 x 1000 and 100 bits among 3 nodes using MPI
 
 UserTime: 97.172 RealTime: 97.4089 Bitsize: 103464 -i 3 -q -1 -n 1000 -b 100 -s 1562744869 -d "Distributed"
 
