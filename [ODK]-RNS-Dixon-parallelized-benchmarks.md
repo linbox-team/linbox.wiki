@@ -60,21 +60,27 @@
 | 500 | 100   | 124    | 4     | 6.8303  | 2.9827 | 2.5515  | 1.2883    |
 | 500 | 100   | 128    | 4     | 6.9664  | 3.0790 | 2.6000  | 1.2790    |
 
-- DIM 100
+- DIM 100 BSIZE 100
 
 ![100_100_boree](https://user-images.githubusercontent.com/8821452/60966872-8c9b2b00-a319-11e9-94f9-fa664b6b6e1e.png)
 
-- DIM 200
+- DIM 200 BSIZE 100
 
 ![200_100_boree](https://user-images.githubusercontent.com/8821452/60966925-a9cff980-a319-11e9-9e8f-e8b8e2678189.png)
 
-- DIM 300
+- DIM 300 BSIZE 100
 
 ![300_100_boree](https://user-images.githubusercontent.com/8821452/60967074-12b77180-a31a-11e9-8ff2-34153341cf23.png)
 
-- DIM 500
+- DIM 500 BSIZE 100
 
 ![500_100-boree](https://user-images.githubusercontent.com/8821452/60966213-ff0b0b80-a317-11e9-8d00-6f70be85a559.png)
+
+- DIM 100 BSIZE 1000
+
+![100_1000_boree](https://user-images.githubusercontent.com/8821452/60967325-af7a0f00-a31a-11e9-872c-aebf21c88215.png)
+
+- Proposition : ???
 
 # 2019-07-02
 
